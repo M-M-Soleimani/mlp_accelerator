@@ -1,0 +1,4 @@
+Accuracy      : 0.951000
+Loss          : 0.165666
+Training Time : 28.35 seconds
+Parameters    : 12730
