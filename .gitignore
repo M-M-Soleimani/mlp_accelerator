@@ -16,3 +16,13 @@ evaluation/
 
 *.keras
 *.npy
+
+# Trained models
+models/*.keras
+
+# Exported weights
+weights/*.npy
+
+# Quantized weights
+weights/*.txt
+weights/*.mem
