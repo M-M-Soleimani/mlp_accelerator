@@ -1,6 +1,5 @@
 from pathlib import Path
 
-
 # =============================================================================
 # Project paths
 # =============================================================================
@@ -57,6 +56,10 @@ INT8_FRACTIONAL_BITS = 4
 
 INT16_BITS = 16
 INT16_FRACTIONAL_BITS = 8
+
+QUANTIZATION_INPUT_DIR = ROOT_DIR / "data" / "quantized"
+INT8_INPUT_DIR = QUANTIZATION_INPUT_DIR / "int8"
+INT16_INPUT_DIR = QUANTIZATION_INPUT_DIR / "int16"
 
 
 # =============================================================================

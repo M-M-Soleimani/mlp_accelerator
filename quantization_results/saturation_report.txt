@@ -1,0 +1,318 @@
+Fixed-Point Quantization Report
+======================================================================
+
+INT8 Model Parameters
+----------------------------------------------------------------------
+
+Parameter: w1.npy
+Dtype: int8
+Q-format: Q(4,4)
+Bits: 8
+Fractional bits: 4
+Scale: 16
+Values: 12544
+Memory: 12544 bytes
+Float range: [-1.21019220, 1.14070284]
+Scaled range: [-19.36307526, 18.25124550]
+Integer range: [-128, 127]
+Quantized range: [-19, 18]
+Dequantized range: [-1.18750000, 1.12500000]
+Total MAE: 0.0154854515
+Total MSE: 0.0003212612
+Quantization MAE: 0.0154854515
+Quantization MSE: 0.0003212612
+Saturation MAE: 0.0000000000
+Saturation MSE: 0.0000000000
+Saturated low: 0
+Saturated high: 0
+Total saturated: 0
+Saturation ratio: 0.000000%
+Status: NO SATURATION
+
+Parameter: b1.npy
+Dtype: int8
+Q-format: Q(4,4)
+Bits: 8
+Fractional bits: 4
+Scale: 16
+Values: 16
+Memory: 16 bytes
+Float range: [-0.24151933, 0.43283388]
+Scaled range: [-3.86430931, 6.92534208]
+Integer range: [-128, 127]
+Quantized range: [-4, 7]
+Dequantized range: [-0.25000000, 0.43750000]
+Total MAE: 0.0176570213
+Total MSE: 0.0003975619
+Quantization MAE: 0.0176570213
+Quantization MSE: 0.0003975619
+Saturation MAE: 0.0000000000
+Saturation MSE: 0.0000000000
+Saturated low: 0
+Saturated high: 0
+Total saturated: 0
+Saturation ratio: 0.000000%
+Status: NO SATURATION
+
+Parameter: w2.npy
+Dtype: int8
+Q-format: Q(4,4)
+Bits: 8
+Fractional bits: 4
+Scale: 16
+Values: 160
+Memory: 160 bytes
+Float range: [-1.64052141, 1.18260133]
+Scaled range: [-26.24834251, 18.92162132]
+Integer range: [-128, 127]
+Quantized range: [-26, 19]
+Dequantized range: [-1.62500000, 1.18750000]
+Total MAE: 0.0158661523
+Total MSE: 0.0003354192
+Quantization MAE: 0.0158661523
+Quantization MSE: 0.0003354192
+Saturation MAE: 0.0000000000
+Saturation MSE: 0.0000000000
+Saturated low: 0
+Saturated high: 0
+Total saturated: 0
+Saturation ratio: 0.000000%
+Status: NO SATURATION
+
+Parameter: b2.npy
+Dtype: int8
+Q-format: Q(4,4)
+Bits: 8
+Fractional bits: 4
+Scale: 16
+Values: 10
+Memory: 10 bytes
+Float range: [-0.50971717, 0.54002607]
+Scaled range: [-8.15547466, 8.64041710]
+Integer range: [-128, 127]
+Quantized range: [-8, 9]
+Dequantized range: [-0.50000000, 0.56250000]
+Total MAE: 0.0179899614
+Total MSE: 0.0003892934
+Quantization MAE: 0.0179899614
+Quantization MSE: 0.0003892934
+Saturation MAE: 0.0000000000
+Saturation MSE: 0.0000000000
+Saturated low: 0
+Saturated high: 0
+Total saturated: 0
+Saturation ratio: 0.000000%
+Status: NO SATURATION
+
+
+INT8 Input Data
+----------------------------------------------------------------------
+
+Parameter: x_train
+Dtype: int8
+Q-format: Q(4,4)
+Bits: 8
+Fractional bits: 4
+Scale: 16
+Values: 47040000
+Memory: 47040000 bytes
+Float range: [0.00000000, 1.00000000]
+Scaled range: [0.00000000, 16.00000000]
+Integer range: [-128, 127]
+Quantized range: [0, 16]
+Dequantized range: [0.00000000, 1.00000000]
+Total MAE: 0.0023942039
+Total MSE: 0.0000440860
+Quantization MAE: 0.0023942039
+Quantization MSE: 0.0000440860
+Saturation MAE: 0.0000000000
+Saturation MSE: 0.0000000000
+Saturated low: 0
+Saturated high: 0
+Total saturated: 0
+Saturation ratio: 0.000000%
+Status: NO SATURATION
+
+Parameter: x_test
+Dtype: int8
+Q-format: Q(4,4)
+Bits: 8
+Fractional bits: 4
+Scale: 16
+Values: 7840000
+Memory: 7840000 bytes
+Float range: [0.00000000, 1.00000000]
+Scaled range: [0.00000000, 16.00000000]
+Integer range: [-128, 127]
+Quantized range: [0, 16]
+Dequantized range: [0.00000000, 1.00000000]
+Total MAE: 0.0023894329
+Total MSE: 0.0000437924
+Quantization MAE: 0.0023894329
+Quantization MSE: 0.0000437924
+Saturation MAE: 0.0000000000
+Saturation MSE: 0.0000000000
+Saturated low: 0
+Saturated high: 0
+Total saturated: 0
+Saturation ratio: 0.000000%
+Status: NO SATURATION
+
+
+INT16 Model Parameters
+----------------------------------------------------------------------
+
+Parameter: w1.npy
+Dtype: int16
+Q-format: Q(8,8)
+Bits: 16
+Fractional bits: 8
+Scale: 256
+Values: 12544
+Memory: 25088 bytes
+Float range: [-1.21019220, 1.14070284]
+Scaled range: [-309.80920410, 292.01992798]
+Integer range: [-32768, 32767]
+Quantized range: [-310, 292]
+Dequantized range: [-1.21093750, 1.14062500]
+Total MAE: 0.0009825742
+Total MSE: 0.0000012801
+Quantization MAE: 0.0009825742
+Quantization MSE: 0.0000012801
+Saturation MAE: 0.0000000000
+Saturation MSE: 0.0000000000
+Saturated low: 0
+Saturated high: 0
+Total saturated: 0
+Saturation ratio: 0.000000%
+Status: NO SATURATION
+
+Parameter: b1.npy
+Dtype: int16
+Q-format: Q(8,8)
+Bits: 16
+Fractional bits: 8
+Scale: 256
+Values: 16
+Memory: 32 bytes
+Float range: [-0.24151933, 0.43283388]
+Scaled range: [-61.82894897, 110.80547333]
+Integer range: [-32768, 32767]
+Quantized range: [-62, 111]
+Dequantized range: [-0.24218750, 0.43359375]
+Total MAE: 0.0009987224
+Total MSE: 0.0000012336
+Quantization MAE: 0.0009987224
+Quantization MSE: 0.0000012336
+Saturation MAE: 0.0000000000
+Saturation MSE: 0.0000000000
+Saturated low: 0
+Saturated high: 0
+Total saturated: 0
+Saturation ratio: 0.000000%
+Status: NO SATURATION
+
+Parameter: w2.npy
+Dtype: int16
+Q-format: Q(8,8)
+Bits: 16
+Fractional bits: 8
+Scale: 256
+Values: 160
+Memory: 320 bytes
+Float range: [-1.64052141, 1.18260133]
+Scaled range: [-419.97348022, 302.74594116]
+Integer range: [-32768, 32767]
+Quantized range: [-420, 303]
+Dequantized range: [-1.64062500, 1.18359375]
+Total MAE: 0.0010071079
+Total MSE: 0.0000013493
+Quantization MAE: 0.0010071079
+Quantization MSE: 0.0000013493
+Saturation MAE: 0.0000000000
+Saturation MSE: 0.0000000000
+Saturated low: 0
+Saturated high: 0
+Total saturated: 0
+Saturation ratio: 0.000000%
+Status: NO SATURATION
+
+Parameter: b2.npy
+Dtype: int16
+Q-format: Q(8,8)
+Bits: 16
+Fractional bits: 8
+Scale: 256
+Values: 10
+Memory: 20 bytes
+Float range: [-0.50971717, 0.54002607]
+Scaled range: [-130.48759460, 138.24667358]
+Integer range: [-32768, 32767]
+Quantized range: [-130, 138]
+Dequantized range: [-0.50781250, 0.53906250]
+Total MAE: 0.0011158396
+Total MSE: 0.0000017122
+Quantization MAE: 0.0011158396
+Quantization MSE: 0.0000017122
+Saturation MAE: 0.0000000000
+Saturation MSE: 0.0000000000
+Saturated low: 0
+Saturated high: 0
+Total saturated: 0
+Saturation ratio: 0.000000%
+Status: NO SATURATION
+
+
+INT16 Input Data
+----------------------------------------------------------------------
+
+Parameter: x_train
+Dtype: int16
+Q-format: Q(8,8)
+Bits: 16
+Fractional bits: 8
+Scale: 256
+Values: 47040000
+Memory: 94080000 bytes
+Float range: [0.00000000, 1.00000000]
+Scaled range: [0.00000000, 256.00000000]
+Integer range: [-32768, 32767]
+Quantized range: [0, 256]
+Dequantized range: [0.00000000, 1.00000000]
+Total MAE: 0.0001063298
+Total MSE: 0.0000001307
+Quantization MAE: 0.0001063298
+Quantization MSE: 0.0000001307
+Saturation MAE: 0.0000000000
+Saturation MSE: 0.0000000000
+Saturated low: 0
+Saturated high: 0
+Total saturated: 0
+Saturation ratio: 0.000000%
+Status: NO SATURATION
+
+Parameter: x_test
+Dtype: int16
+Q-format: Q(8,8)
+Bits: 16
+Fractional bits: 8
+Scale: 256
+Values: 7840000
+Memory: 15680000 bytes
+Float range: [0.00000000, 1.00000000]
+Scaled range: [0.00000000, 256.00000000]
+Integer range: [-32768, 32767]
+Quantized range: [0, 256]
+Dequantized range: [0.00000000, 1.00000000]
+Total MAE: 0.0001057990
+Total MSE: 0.0000001301
+Quantization MAE: 0.0001057990
+Quantization MSE: 0.0000001301
+Saturation MAE: 0.0000000000
+Saturation MSE: 0.0000000000
+Saturated low: 0
+Saturated high: 0
+Total saturated: 0
+Saturation ratio: 0.000000%
+Status: NO SATURATION
+
