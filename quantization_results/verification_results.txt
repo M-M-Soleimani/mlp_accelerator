@@ -1,0 +1,92 @@
+# Hardware Verification Results
+
+## FP32
+
+Accuracy  : 95.1000%
+Precision : 95.1296%
+Recall    : 95.1000%
+F1 Score  : 95.1027%
+FP32 Agreement : 100.0000%
+Accuracy Drop  : 0.0000 percentage points
+
+## INT8_ACC16
+
+Accuracy  : 94.9000%
+Precision : 94.9411%
+Recall    : 94.9000%
+F1 Score  : 94.8989%
+FP32 Agreement : 98.9600%
+Accuracy Drop  : 0.2000 percentage points
+
+Saturation
+Hidden Low    : 0
+Hidden High   : 0
+Hidden Total  : 0
+Output Low    : 0
+Output High   : 0
+Output Total  : 0
+Total         : 0
+
+## INT8_ACC32
+
+Accuracy  : 94.9000%
+Precision : 94.9411%
+Recall    : 94.9000%
+F1 Score  : 94.8989%
+FP32 Agreement : 98.9600%
+Accuracy Drop  : 0.2000 percentage points
+
+Saturation
+Hidden Low    : 0
+Hidden High   : 0
+Hidden Total  : 0
+Output Low    : 0
+Output High   : 0
+Output Total  : 0
+Total         : 0
+
+## INT16_ACC16
+
+Accuracy  : 40.1100%
+Precision : 50.4231%
+Recall    : 40.1100%
+F1 Score  : 35.8255%
+FP32 Agreement : 40.1400%
+Accuracy Drop  : 54.9900 percentage points
+
+Saturation
+Hidden Low    : 46487
+Hidden High   : 97440
+Hidden Total  : 143927
+Output Low    : 44760
+Output High   : 7187
+Output Total  : 51947
+Total         : 195874
+
+## INT16_ACC32
+
+Accuracy  : 95.0900%
+Precision : 95.1205%
+Recall    : 95.0900%
+F1 Score  : 95.0929%
+FP32 Agreement : 99.9300%
+Accuracy Drop  : 0.0100 percentage points
+
+Saturation
+Hidden Low    : 0
+Hidden High   : 0
+Hidden Total  : 0
+Output Low    : 0
+Output High   : 0
+Output Total  : 0
+Total         : 0
+
+## Configuration Comparison
+
+Configuration         Accuracy     Agreement     Acc. Drop    Saturation
+------------------------------------------------------------------------
+FP32                  95.1000%     100.0000%       0.0000             0
+INT8_ACC16            94.9000%      98.9600%       0.2000             0
+INT8_ACC32            94.9000%      98.9600%       0.2000             0
+INT16_ACC16           40.1100%      40.1400%      54.9900        195874
+INT16_ACC32           95.0900%      99.9300%       0.0100             0
