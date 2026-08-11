@@ -1,4 +1,7 @@
-Accuracy : 0.951000
-Precision: 0.951296
-Recall   : 0.951000
-F1-score : 0.951027
+Model Evaluation Results
+========================================
+
+Accuracy  : 95.1000%
+Precision : 95.1296%
+Recall    : 95.1000%
+F1 Score  : 95.1027%
